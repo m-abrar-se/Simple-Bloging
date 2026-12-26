@@ -18,8 +18,7 @@ Simple Bloging is a web application that allows users to create, read, update, a
 To set up the project locally, follow these steps:
 
 1. **Clone the repository:**
-   ```sh
-https://github.com/Abrar140/WebProjects.git
+   ```sh https://github.com/Abrar140/WebProjects.git
 
 ##Before running 
 make sure to  install dependencies 
